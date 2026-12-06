@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05T17:59:02+00:00",
+ "bijgewerkt": "2026-12-06T00:04:04+00:00",
  "bron": "https://www.hollandsevelden.nl/competities/2026-2027/landelijk/derde-divisie-b/",
  "competitie": "Derde Divisie B",
  "seizoen": "2026/2027",
@@ -27,20 +27,20 @@
   {
    "pos": 2,
    "club": "VV Noordwijk",
-   "wed": 15,
-   "wgv": "11-3-1",
+   "wed": 16,
+   "wgv": "11-3-2",
    "pnt": 36,
-   "dv": 32,
-   "dt": 9,
-   "ds": 23,
+   "dv": 33,
+   "dt": 11,
+   "ds": 22,
    "vorm": []
   },
   {
    "pos": 3,
    "club": "Excelsior Maassluis",
-   "wed": 15,
-   "wgv": "10-2-3",
-   "pnt": 32,
+   "wed": 16,
+   "wgv": "10-3-3",
+   "pnt": 33,
    "dv": 29,
    "dt": 14,
    "ds": 15,
@@ -71,12 +71,12 @@
   {
    "pos": 6,
    "club": "UDI '19",
-   "wed": 15,
-   "wgv": "8-3-4",
-   "pnt": 27,
-   "dv": 28,
+   "wed": 16,
+   "wgv": "9-3-4",
+   "pnt": 30,
+   "dv": 30,
    "dt": 17,
-   "ds": 11,
+   "ds": 13,
    "vorm": []
   },
   {
@@ -115,12 +115,12 @@
   {
    "pos": 10,
    "club": "VV Dongen",
-   "wed": 15,
-   "wgv": "7-1-7",
+   "wed": 16,
+   "wgv": "7-1-8",
    "pnt": 22,
    "dv": 29,
-   "dt": 28,
-   "ds": 1,
+   "dt": 31,
+   "ds": -2,
    "vorm": []
   },
   {
@@ -147,6 +147,17 @@
   },
   {
    "pos": 13,
+   "club": "VVSB",
+   "wed": 16,
+   "wgv": "5-2-9",
+   "pnt": 17,
+   "dv": 25,
+   "dt": 32,
+   "ds": -7,
+   "vorm": []
+  },
+  {
+   "pos": 14,
    "club": "RBC",
    "wed": 16,
    "wgv": "4-3-9",
@@ -157,47 +168,36 @@
    "vorm": []
   },
   {
-   "pos": 14,
-   "club": "VVSB",
-   "wed": 15,
-   "wgv": "4-2-9",
-   "pnt": 14,
-   "dv": 22,
-   "dt": 32,
-   "ds": -10,
-   "vorm": []
-  },
-  {
    "pos": 15,
-   "club": "VV Achilles Veen",
-   "wed": 15,
-   "wgv": "4-0-11",
-   "pnt": 12,
-   "dv": 19,
-   "dt": 35,
-   "ds": -16,
-   "vorm": []
-  },
-  {
-   "pos": 16,
    "club": "VV UNA",
-   "wed": 15,
-   "wgv": "2-5-8",
-   "pnt": 11,
+   "wed": 16,
+   "wgv": "2-6-8",
+   "pnt": 12,
    "dv": 17,
    "dt": 29,
    "ds": -12,
    "vorm": []
   },
   {
+   "pos": 16,
+   "club": "VV Achilles Veen",
+   "wed": 16,
+   "wgv": "4-0-12",
+   "pnt": 12,
+   "dv": 19,
+   "dt": 37,
+   "ds": -18,
+   "vorm": []
+  },
+  {
    "pos": 17,
    "club": "RKSV Groene Ster",
-   "wed": 15,
-   "wgv": "2-3-10",
-   "pnt": 9,
-   "dv": 16,
-   "dt": 39,
-   "ds": -23,
+   "wed": 16,
+   "wgv": "3-3-10",
+   "pnt": 12,
+   "dv": 18,
+   "dt": 40,
+   "ds": -22,
    "vorm": []
   },
   {
